@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.pytest_cache/
+.mypy_cache/
+
+# VSCode
+.vscode/
+
+# Lab CLI Specific
+# Generated dataset for testing
+dataset/
+
+# Backup store (local state)
+store/
+
+# Restore output directory
+restored/
+
+# Temporary files
+*.tmp
+*.bak

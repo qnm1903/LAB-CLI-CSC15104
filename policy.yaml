@@ -1,0 +1,24 @@
+# Policy configuration for backup CLI
+users:
+  LENOVO: admin     # Default user as Admin
+
+roles:
+  admin:
+    - init
+    - backup
+    - list-snapshots
+    - verify
+    - restore
+    - audit-verify
+  
+  operator:
+    - backup
+    - list-snapshots
+    - verify
+    - restore
+    - audit-verify
+  
+  auditor:
+    - list-snapshots
+    - verify
+    - audit-verify
